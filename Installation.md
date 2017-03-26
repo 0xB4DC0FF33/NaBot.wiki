@@ -49,5 +49,13 @@ Just choose the server on wich you want to invite your bot and click on "Authori
 ### Last settings
 
 Your bot is created and authorized to joined your server but there's something more to do. In the code folder, you should see a *config.json* file.
+it should look like this : 
+```
+{
+  "token": "MjAyMDI1MDc3NjE5ODE4NDk2.C7iuMA.YagunjKUtEybfSbwNeif_sNF5Jw",
+  "prefix": "$"
+}
+```
+
 Open it and paste your bot's API token between the empty quotes.
-In this file you can also configure the bot's prefix for commands, that means the symbol to put before a command so that the bot can recognize a command, it can only be a __**single**__. By default the prefix is set to '$'.
+In this file you can also configure the bot's prefix for commands, that means the symbol to put before a command so that the bot can recognize a command, it can only be a __**single**__ character. By default the prefix is set to '$'.
