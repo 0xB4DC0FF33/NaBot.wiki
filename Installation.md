@@ -48,8 +48,8 @@ Just choose the server on wich you want to invite your bot and click on "Authori
 
 ### Last settings
 
-Your bot is created and authorized to joined your server but there's something more to do. In the code folder, you should see a *config.json* file.
-it should look like this : 
+Your bot is created and authorized to join your server but there's something more to do. In the code folder, you should see a *config.json* file.
+It should look like this : 
 ```
 {
   "token": "MjAyMDI1MDc3NjE5ODE4NDk2.C7iuMA.YagunjKUtEybfSbwNeif_sNF5Jw",
