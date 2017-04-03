@@ -21,6 +21,32 @@ All the commands are made of three "subparts" the prefix, the command and the ar
 |  *avatar* 	|   Displays the profile picture of anyone mentioned in arguments	    |   any number of mentions	|
 |  *fortune* 	|   Prints a random fortune        	                                    |   	|
 |  *xkcd* 	|   Displays a random XKCD (unless "last" mentioned in arguments) 	    |   nothing / "last"	|
-|  *commitstrip*|   Displays a randomcommitstrip (only french for the moment)	            |   	|
+|  *commitstrip*|   Displays a random commitstrip (only french for the moment)	            |   	|
 |  *pony*       |   Displays a random pony (you can set a tag in argument. ex: happy)       |   any tag (happy, sad, clouds etc...)        |
-   
+
+### Music
+  
+   First, you need to add the music with : *add* *[music title]*
+   The bot will search the web for your music then add it to the queue automatically.
+   Then if you want to play the music, just type the command : *play*
+   The bot will automatically join your voice channel and start playing the music.
+ 
+   Here are the music related commands : 
+
+|  command 	|  description 	                                                            | Arguments  	|
+|---    	|:-:                           	                                            |---	|
+|*add*  | Add a music to the queue. | *music title* |
+|*play* | Play the queue | |
+|*queue*| Displays the current queue | |
+
+Those commands are available only if the bot is playing music : 
+
+
+|  command 	|  description 	                                                            | Arguments  	|
+|---    	|:-:                           	                                            |---	|
+|*pause* | Pause the music  ||
+|*resume*| Resume the music ||
+|*status* | Displays the bot's status (volume / time / playing etc..) | |
+|*volume-*| Lower the volume | |
+|*volume+*| Turn up the volume | |
+|*skip* | Skip the current song | |
